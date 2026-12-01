@@ -11,12 +11,19 @@ Welcome to my GitHub profile.
 ---
 <p align="center">
   <a href="https://commit-history.com/harsh7213">
-    <img src="https://commit-history.com/embed/harsh7213#gh-light-mode-only" alt="Harsh's commit history" />
-    <img src="https://commit-history.com/embed/harsh7213?theme=dark#gh-dark-mode-only" alt="Harsh's commit history" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/harsh7213?theme=dark" />
+      <img src="https://commit-history.com/embed/harsh7213" alt="Harsh's commit history" />
+    </picture>
   </a>
+</p>
+<hr />
+<p align="center">
   <a href="https://leetcode.com/u/harsh2700">
-    <img src="https://leetcode-stats-six.vercel.app/Harsh2700?theme=light#gh-light-mode-only" alt="LeetCode stats" />
-    <img src="https://leetcode-stats-six.vercel.app/Harsh2700?theme=dark#gh-dark-mode-only" alt="LeetCode stats" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Harsh2700?ext=heatmap&theme=dark" />
+      <img src="https://leetcard.jacoblin.cool/Harsh2700?ext=heatmap&theme=light" alt="Harsh2700 LeetCode stats and submission heatmap" />
+    </picture>
   </a>
 </p>
 
