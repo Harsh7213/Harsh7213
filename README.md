@@ -9,18 +9,17 @@ Welcome to my GitHub profile.
 [shorty](https://github.com/harsh7213/shorty) - URL Shortner
 
 ---
-<table>
-  <tr>
-    <td>
-      <a href="https://leetcode.com/u/harsh2700">
-        <img src="https://leetcode-stats-six.vercel.app/Harsh2700" alt="LeetCode stats" />
-      </a>
-    </td>
-    <td>
-      <img src="https://github-stats-extended.vercel.app/api?username=Harsh7213" alt="Harsh GitHub stats" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://commit-history.com/harsh7213">
+    <img src="https://commit-history.com/embed/harsh7213#gh-light-mode-only" alt="Harsh's commit history" />
+    <img src="https://commit-history.com/embed/harsh7213?theme=dark#gh-dark-mode-only" alt="Harsh's commit history" />
+  </a>
+  <a href="https://leetcode.com/u/harsh2700">
+    <img src="https://leetcode-stats-six.vercel.app/Harsh2700?theme=light#gh-light-mode-only" alt="LeetCode stats" />
+    <img src="https://leetcode-stats-six.vercel.app/Harsh2700?theme=dark#gh-dark-mode-only" alt="LeetCode stats" />
+  </a>
+</p>
+
 
 ---
 ### Skills
